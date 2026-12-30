@@ -1,0 +1,6 @@
+{
+  "name": "KALA ATELIER — Toko Fashion Minimalis",
+  "description": "Website e-commerce fashion kontemporer dengan katalog varian ukuran dan warna, panduan ukuran, keranjang persisten, checkout WhatsApp, dan konsultan gaya AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
